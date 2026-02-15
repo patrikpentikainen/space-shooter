@@ -1,5 +1,8 @@
  # 🚀 Space Shooter
 
+ [![Play](https://img.shields.io/badge/▶%20Play-Online-brightgreen?style=for-the-badge)](https://patrikpentikainen.github.io/space-shooter/)
+
+
 A complete 2D arcade-style space shooter built with HTML5 Canvas, CSS3, and Vanilla JavaScript.
 Includes a modular audio system powered by the Web Audio API with persistent volume settings.
 
@@ -30,11 +33,11 @@ The game features a scalable architecture, progressive difficulty, particle effe
 
 ## 🎯 Controls
 
-| Action                            | Key                         |
-|-----------------------------------|-----------------------------|
-| Move Left                         | `←` or `A`                  |
-| Move Right                        | `→` or `D`                  |
-| Shoot                             | `Space`                     |
+| Action      | Key         |
+|:------------|:-----------:|
+| Move Left   | `←` or `A`  |
+| Move Right  | `→` or `D`  |
+| Shoot       | `Space`     |
 
 ## 🔊 Audio System
 
@@ -133,6 +136,9 @@ Developed by Patrik Pentikäinen
 
 # 🚀 Space Shooter
 
+[![Play](https://img.shields.io/badge/▶%20Play-Online-brightgreen?style=for-the-badge)](https://patrikpentikainen.github.io/space-shooter/)
+
+
 Täydellinen 2D arcade-tyylinen avaruusräiskintäpeli, joka on rakennettu HTML5 Canvasilla, CSS3:lla ja puhtaalla (Vanilla) JavaScriptillä.
 Sisältää modulaarisen äänijärjestelmän, joka hyödyntää Web Audio API:a sekä pysyvät äänenvoimakkuusasetukset.
 
@@ -163,11 +169,11 @@ Vaikeustaso kasvaa pisteiden myötä, ja peli sisältää partikkeliefektejä, m
 
 ## 🎯 Ohjaimet
 
-| Toiminto                          | Näppäin                     |
-|-----------------------------------|-----------------------------|
-| Liiku vasemmalle                  | `←` tai `A`                 |                
-| Liiku oikealle                    | `→` tai `D`                 |
-| Ammu                              | `Välilyönti`                |
+| Toiminto           | Näppäin      |
+|:-------------------|:------------:|
+| Liiku vasemmalle   | `←` tai `A`  |                
+| Liiku oikealle     | `→` tai `D`  |
+| Ammu               | `Välilyönti` |
 
 ## 🔊 Äänijärjestelmä
 
